@@ -1,0 +1,12 @@
+[submodule "app"]
+	path = app
+	url = https://github.com/ca2/app
+[submodule "app-simple"]
+	path = app-simple
+	url = https://github.com/ca2/app-simple
+[submodule "console"]
+	path = console
+	url = https://github.com/ca2/console
+[submodule "LowLudsStarter"]
+	path = LowLudsStarter
+	url = https://github.com/lowluds/LowLudsStarter
